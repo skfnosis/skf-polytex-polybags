@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict 59JkdwayKEtLYhKhyNYURpmdVaET27CLGzezFchKiOOg2V8zC6wEbI6aWcI6Yhs
+\restrict 32QneFG7iYeDAIE4dD6RuYlDPKjtTGk7JurHv89ZDdv6iUkz2WfVaBD1Xi2Jauq
 
 -- Dumped from database version 17.6
--- Dumped by pg_dump version 17.11 (Ubuntu 17.11-1.pgdg26.04+2)
+-- Dumped by pg_dump version 17.12 (Ubuntu 17.12-1.pgdg26.04+1)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -2141,6 +2141,7 @@ f2e8b8ea-1d63-4ab5-b922-f71a21b0ccf6	deleted	invoice	purchase	PI-03	2026-08-17	s
 14f15be8-806f-495d-ad7f-9eb7f47af55a	deleted	payment	cpv	CPV-51	2026-10-12	\N	ZAK ENTERPRISES	300000	3b485a4c-5dcb-4a33-885c-7a9f62427783	Admin	2026-10-14 06:09:26.752612+00	{"payment": {"id": "c04c3c53-bb7e-4adf-9918-9f6bb38a234b", "notes": "From Awami", "amount": 300000, "method": "cash", "status": "voided", "party_id": "3df7c6fc-b219-4436-99c4-4caba186a5ae", "cheque_no": null, "direction": "payment", "voided_at": "2026-10-14T06:09:19.27389+00:00", "voided_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "created_at": "2026-10-12T19:52:44.936962+00:00", "created_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "voucher_no": "CPV-51", "void_reason": "double", "payment_date": "2026-10-12", "direct_account_id": null, "linked_invoice_id": null, "cash_bank_account_id": "46ff676e-30cb-49e1-901b-f714a0c05ed1"}, "party_name": "ZAK ENTERPRISES", "direct_account_name": null, "cash_bank_account_name": "Cash in Hand"}
 d0a477ca-b06b-4155-909f-c9eeddecb898	deleted	payment	crv	CRV-34	2026-10-12	\N	FARAZ SPORTS DYEING	1200000	3b485a4c-5dcb-4a33-885c-7a9f62427783	Admin	2026-10-14 06:09:35.968411+00	{"payment": {"id": "10ff369c-eea4-42d3-b904-33c8e60c9ddd", "notes": "2 chq", "amount": 1200000, "method": "cash", "status": "voided", "party_id": "15f0a516-f34b-41ce-80df-e21cc0554b9a", "cheque_no": null, "direction": "receipt", "voided_at": "2026-10-14T06:06:12.17239+00:00", "voided_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "created_at": "2026-10-12T18:49:47.598041+00:00", "created_by": "e7399901-e484-46a3-95dc-60bc308f5426", "voucher_no": "CRV-34", "void_reason": "double", "payment_date": "2026-10-12", "direct_account_id": null, "linked_invoice_id": null, "cash_bank_account_id": "46ff676e-30cb-49e1-901b-f714a0c05ed1"}, "party_name": "FARAZ SPORTS DYEING", "direct_account_name": null, "cash_bank_account_name": "Cash in Hand"}
 d9477820-5ea6-45f6-bc11-5fc2dd2a5db6	deleted	invoice	purchase	PI-05	2026-10-01	skf_polybags	ZAK ENTERPRISES	2380000.70	3b485a4c-5dcb-4a33-885c-7a9f62427783	Admin	2026-10-30 18:40:39.747056+00	{"items": [{"id": "0dbcad65-e1e5-4e6f-96db-ffde0e85016c", "gsm": null, "rate": 680, "unit": "KG", "color": null, "amount": 378250.00, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 556.25, "narration": "24-08-26", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "dac26ab7-d037-40ad-ab6d-bd0ae95d5786", "gsm": null, "rate": 640, "unit": "KG", "color": null, "amount": 16000, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 25, "narration": "22 09 26", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "b513d502-6df2-4927-80c5-027f03922785", "gsm": null, "rate": 640, "unit": "KG", "color": null, "amount": 129888.00, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 202.95, "narration": "26-09-26", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "e323cc80-ebd1-425c-9828-a17b52552121", "gsm": null, "rate": 665, "unit": "KG", "color": null, "amount": 21911.75, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 32.95, "narration": "18 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "e42a11b2-23ee-43f3-a3f9-1b311c6607c0", "gsm": null, "rate": 640, "unit": "KG", "color": null, "amount": 66944.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 104.6, "narration": "23 Sept", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "e620033f-9be8-423c-bf65-e259e1795f84", "gsm": null, "rate": 110, "unit": "KG", "color": null, "amount": 29370, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 267, "narration": null, "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "a94b8782-dbdc-4b59-85cb-e9b1c44fbb91", "gsm": null, "rate": 730, "unit": "KG", "color": null, "amount": 194910, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 267, "narration": "Waste", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "e4b9fd66-a1cb-40a4-bafe-b5fed4ca8eab", "gsm": null, "rate": 625, "unit": "KG", "color": null, "amount": 148500.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 237.6, "narration": "Waste", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "d87fab24-42c1-48cd-b5e6-0a778ef2a251", "gsm": null, "rate": 615, "unit": "KG", "color": null, "amount": 164051.25, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 266.75, "narration": "21 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "1f7e3cf5-b701-4fba-8c5c-408a36228388", "gsm": null, "rate": 615, "unit": "KG", "color": null, "amount": 328717.5, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 534.5, "narration": "15 Sept", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "9983d9c0-c1b9-410c-8fb7-25360043d4dc", "gsm": null, "rate": 635, "unit": "KG", "color": null, "amount": 396430.5, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 624.3, "narration": "25 Sept", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "9d51a08f-b4fc-49d1-8420-69662478a7cd", "gsm": null, "rate": 880, "unit": "KG", "color": null, "amount": 79376.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 90.2, "narration": "20 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "a8e9913c-749d-4420-b212-20cddb979528", "gsm": null, "rate": 130, "unit": "KG", "color": null, "amount": 8840, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 68, "narration": "22 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "ca692341-dcb4-4855-8638-3d1d2ab1aee9", "gsm": null, "rate": 17647, "unit": "PCS", "color": null, "amount": 17647, "item_id": "a4d88bd2-4cc5-46b6-8a5a-7320f8676507", "quantity": 1, "narration": "Awami", "description": "SALE TAX INVOICE", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "30ddfd8d-24c0-49b7-b8da-71a27d5928ab", "gsm": null, "rate": 665, "unit": "KG", "color": null, "amount": 21399.70, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 32.18, "narration": "15 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "cb46afed-085f-475c-bdb4-400cb341d129", "gsm": null, "rate": 880, "unit": "KG", "color": null, "amount": 25168.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 28.6, "narration": "15 Aug", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "20c508d7-24bd-487c-88fc-b4481a00f54a", "gsm": null, "rate": 1581, "unit": "PCS", "color": null, "amount": 1581, "item_id": "4237b09a-1618-403a-9c21-18976904a79d", "quantity": 1, "narration": null, "description": "Block", "reserved_for_party_id": null, "fulfilled_from_item_id": null}, {"id": "112a7d55-4c67-4990-9b2b-ec6c045bcd0b", "gsm": null, "rate": 680, "unit": "KG", "color": null, "amount": 351016.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 516.2, "narration": "30 July Missing Bill", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}], "invoice": {"id": "352f89f8-dcd5-4ffa-a651-3aff424ea412", "status": "voided", "category": "polybags", "party_id": "3df7c6fc-b219-4436-99c4-4caba186a5ae", "brand_key": "skf_polybags", "narration": null, "voided_at": "2026-10-30T18:40:35.859405+00:00", "voided_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "created_at": "2026-10-30T18:15:05.180335+00:00", "created_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "invoice_no": "PI-05", "tax_amount": 0, "void_reason": "double", "invoice_date": "2026-10-01", "invoice_type": "purchase", "total_amount": 2380000.70, "customer_po_no": null, "discount_amount": 0, "linked_order_id": null, "loading_charges": 0, "transport_charges": 0, "supplier_invoice_no": null}}
+0b60583c-2349-4e8a-bdbf-324a2b046da3	deleted	invoice	sale	SI-39	2026-12-07	skf_polybags	FARAZ SPORTS DYEING	337980.0	3b485a4c-5dcb-4a33-885c-7a9f62427783	Admin	2026-12-07 12:16:05.007881+00	{"items": [{"id": "64d605e9-a910-4c71-a284-4078a3389fed", "gsm": null, "rate": 600, "unit": "KG", "color": null, "amount": 337980.0, "item_id": "7f06a687-636e-4f8a-b4be-8fb4d4090352", "quantity": 563.3, "narration": "36*60", "description": "LLD Polybag", "reserved_for_party_id": null, "fulfilled_from_item_id": null}], "invoice": {"id": "a5ce6dee-c402-4661-b6f0-8934844a683c", "status": "voided", "category": "polybags", "party_id": "15f0a516-f34b-41ce-80df-e21cc0554b9a", "brand_key": "skf_polybags", "narration": null, "voided_at": "2026-12-07T12:15:59.347619+00:00", "voided_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "created_at": "2026-12-07T12:12:17.035338+00:00", "created_by": "3b485a4c-5dcb-4a33-885c-7a9f62427783", "invoice_no": "SI-39", "tax_amount": 0, "void_reason": "missing", "invoice_date": "2026-12-07", "invoice_type": "sale", "total_amount": 337980.0, "customer_po_no": null, "discount_amount": 0, "linked_order_id": null, "loading_charges": 0, "transport_charges": 0, "supplier_invoice_no": null}}
 \.
 
 
@@ -2157,7 +2158,7 @@ COPY public.expenses (id, expense_date, expense_account_id, cash_bank_account_id
 --
 
 COPY public.heartbeat (id, pinged_at) FROM stdin;
-1	2026-11-07 05:09:41+00
+1	2026-12-07 06:56:03+00
 \.
 
 
@@ -2298,6 +2299,22 @@ d74f33ef-ebae-46e5-9583-607c6806e9a5	700b5a80-bc0e-4798-8216-c35b7672f7a2	18.3	K
 17abb238-23d5-4d30-a3dd-4320bf75250e	3e51ce13-561a-4576-a393-279132bead03	183.05	KG	600	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	29-Oct	\N	\N	\N	\N
 1798e2c0-0a44-41f6-8f35-dd924715b7e0	3e51ce13-561a-4576-a393-279132bead03	197.7	KG	600	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	31-Oct	\N	\N	\N	\N
 dcd7d23a-51ec-41a2-af0a-f8ad4cd87a7c	3e51ce13-561a-4576-a393-279132bead03	241.35	KG	600	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	3-Nov	\N	\N	\N	\N
+be512e8b-9b9a-4c75-84f1-31cd289d7735	a96bf594-c669-4c72-8229-2cc01fe93c6f	3630.659	KG	660	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	\N	\N	\N	\N	\N
+0509ec3e-3000-404f-9802-5647047ac7c4	4b5b3e99-db1d-4431-891e-0fe2da629613	18.5	KG	2350	Interlock Lycra	f0b49011-f712-47a3-80b9-b75a877ca300	\N	\N	\N	Off White 	\N
+1db49b11-29c1-458e-bd9e-9e6f640437f0	4b5b3e99-db1d-4431-891e-0fe2da629613	25.9	KG	1850	Micro Fleece	5d2f70df-e0dc-4986-bcff-66fd4a5d4a90	\N	\N	\N	Green	\N
+39a81121-3b95-4c5a-a9ee-1b23f0869e14	c554229b-4897-4b14-a40e-2e36dd234f5d	50	KG	860	PP	bc16062b-8939-428a-8872-7a6d4313be26	10×12	\N	\N	\N	\N
+948ee2e7-d31a-4f2a-95f6-477a46ed6502	c554229b-4897-4b14-a40e-2e36dd234f5d	30	KG	860	PP	bc16062b-8939-428a-8872-7a6d4313be26	12×14	\N	\N	\N	\N
+f9acd704-53fd-4fb1-b04c-59a5a585fbe2	c554229b-4897-4b14-a40e-2e36dd234f5d	30	KG	860	PP	bc16062b-8939-428a-8872-7a6d4313be26	12×14	\N	\N	\N	\N
+8e1133ec-95d5-44bc-90e2-5e8437e4751d	53c373b2-40af-4635-85b4-6eb866d4c634	293.4	KG	650	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	Print	\N	\N	\N	\N
+3e521300-6842-4251-8384-737446b198ca	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	80.5	KG	750	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	3 bags  Polybag. 31*52	\N	\N	\N	\N
+ef809db3-4183-4705-ab1b-23f556e9dd0a	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	444.9	KG	750	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	18 bags Polybag 31*52	\N	\N	\N	\N
+e8f6cf6f-0e2d-41fa-9ad3-0239106c0a61	5c05bde0-bce5-4741-b3dc-fd654fc8e517	303.5	KG	780	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	12bags poly bag 31*52	\N	\N	\N	\N
+e12e4cae-d11a-4bed-bcdc-5de26cdd0a55	5c05bde0-bce5-4741-b3dc-fd654fc8e517	192.35	KG	780	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	8 bags polybag 36*56	\N	\N	\N	\N
+297008d2-7935-469d-a7ec-5e3f02e84aac	55e8fba3-8d22-4610-aa1c-372242a6147e	57.7	KG	740	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	3 bags  polybag 36*56	\N	\N	\N	\N
+108a1edd-929c-4c38-a22d-91d10fc97a1d	55e8fba3-8d22-4610-aa1c-372242a6147e	334.95	KG	740	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	13bags Polybag 36*56	\N	\N	\N	\N
+11fe3c30-c9f2-4b7e-971d-390ef3eb4ad5	fecafaac-c543-4ce5-802b-767bcad43afd	60	KG	860	PP	bc16062b-8939-428a-8872-7a6d4313be26	14*18	\N	\N	\N	\N
+f32ad7ea-14e9-4ca1-81b0-e783bb2d0245	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	563.3	KG	600	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	36*60	\N	\N	\N	\N
+375e9028-e93b-4610-874e-49a049e8af33	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	159.29	KG	600	LLD Polybag	7f06a687-636e-4f8a-b4be-8fb4d4090352	Reel 26	\N	\N	\N	\N
 \.
 
 
@@ -2341,6 +2358,15 @@ f5816ef7-4104-4882-b6a2-1910a197cd63	SI-28	sale	skf_polybags	polybags	a24d7d03-9
 700b5a80-bc0e-4798-8216-c35b7672f7a2	SI-29	sale	skf_polytex	fabric	8275f744-f561-4852-b850-203de549895c	2026-10-30	208900.0	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-30 11:46:39.154345+00	\N	\N	0	0	0	0	\N	\N
 4fbf8c0d-6e27-4907-8467-22ab4e3cb75d	SI-30	sale	skf_polybags	polybags	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	2026-11-01	337178.00	posted	\N	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-01 16:58:09.996181+00	\N	\N	0	0	0	0	\N	\N
 3e51ce13-561a-4576-a393-279132bead03	SI-31	sale	skf_polybags	polybags	15f0a516-f34b-41ce-80df-e21cc0554b9a	2026-10-31	480450.00	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-11-04 04:55:21.477407+00	\N	\N	0	0	0	0	\N	\N
+a96bf594-c669-4c72-8229-2cc01fe93c6f	SI-32	sale	skf_polybags	polybags	635db2c3-1801-44a6-822a-cf1dbc116223	2026-10-31	2396234.940	posted	\N	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:43:15.695751+00	\N	\N	0	0	0	0	\N	\N
+4b5b3e99-db1d-4431-891e-0fe2da629613	SI-33	sale	skf_polytex	fabric	8275f744-f561-4852-b850-203de549895c	2026-11-12	91390.0	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-11-12 11:04:19.584974+00	\N	\N	0	0	0	0	\N	\N
+c554229b-4897-4b14-a40e-2e36dd234f5d	SI-34	sale	skf_polybags	polybags	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	2026-11-16	94600	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-11-17 17:12:53.788614+00	\N	\N	0	0	0	0	\N	\N
+53c373b2-40af-4635-85b4-6eb866d4c634	SI-35	sale	skf_polybags	polybags	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	2026-11-18	190710.0	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-11-19 19:34:37.098408+00	\N	\N	0	0	0	0	\N	\N
+dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	SI-36	sale	skf_polybags	polybags	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	2026-11-25	394050.0	posted	\N	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-25 07:53:25.679663+00	\N	\N	0	0	0	0	\N	\N
+5c05bde0-bce5-4741-b3dc-fd654fc8e517	SI-37	sale	skf_polybags	polybags	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	2026-11-01	386763.00	posted	\N	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-25 08:02:59.028488+00	\N	\N	0	0	0	0	\N	\N
+55e8fba3-8d22-4610-aa1c-372242a6147e	SI-38	sale	skf_polybags	polybags	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	2026-12-07	290561.00	posted	\N	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-12-07 08:09:58.344252+00	\N	\N	0	0	0	0	\N	\N
+fecafaac-c543-4ce5-802b-767bcad43afd	SI-40	sale	skf_polybags	polybags	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	2026-12-07	51600	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-12-07 12:13:21.078502+00	\N	\N	0	0	0	0	\N	\N
+bf0c26c0-2124-4cb7-bae2-30f911f6b29d	SI-41	sale	skf_polybags	polybags	15f0a516-f34b-41ce-80df-e21cc0554b9a	2026-12-07	433554.00	posted	\N	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-12-07 12:17:04.07849+00	\N	\N	0	0	0	0	\N	\N
 \.
 
 
@@ -2355,17 +2381,17 @@ edcd1631-dd8f-4a56-8356-3487a4293950	BOPP	polybags	PCS	\N	\N	t	\N	2026-08-06 21:
 a4d88bd2-4cc5-46b6-8a5a-7320f8676507	SALE TAX INVOICE	polybags	PCS	17647	\N	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-30 18:06:02.115541+00	\N	\N	\N	product
 964f8d13-6368-4a80-9baf-5a113707aa96	Lycra Jersey	fabric	KG	\N	2500	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-06 08:18:08.150924+00	\N	in_house	\N	product
 4237b09a-1618-403a-9c21-18976904a79d	Block	polybags	PCS	1581	\N	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-08-11 18:47:32.639362+00	\N	\N	\N	product
-7f06a687-636e-4f8a-b4be-8fb4d4090352	LLD Polybag	polybags	PCS	110	600	t	\N	2026-08-06 21:18:20.995209+00	\N	\N	\N	product
 9183c9b2-6fd5-4057-a8aa-b5e264312127	Eva bag	polybags	PCS	\N	47	t	e7399901-e484-46a3-95dc-60bc308f5426	2026-08-31 20:57:05.6573+00	\N	\N	\N	product
-bc16062b-8939-428a-8872-7a6d4313be26	PP	polybags	PCS	\N	860	t	\N	2026-08-06 21:18:20.995209+00	\N	\N	\N	product
+f0b49011-f712-47a3-80b9-b75a877ca300	Interlock Lycra	fabric	KG	\N	2350	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-30 11:45:36.770024+00	\N	in_house	\N	product
+5d2f70df-e0dc-4986-bcff-66fd4a5d4a90	Micro Fleece	fabric	KG	\N	1850	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-06 08:21:12.118716+00	\N	in_house	\N	product
 495d1db9-95b6-4be4-9268-226a56554d7a	Flyers	polybags	PCS	\N	65	t	e7399901-e484-46a3-95dc-60bc308f5426	2026-08-31 20:43:52.717355+00	\N	\N	\N	product
 f2fd52a8-be5e-469d-970a-4e53f9925494	Screens	polybags	PCS	\N	1000	t	e7399901-e484-46a3-95dc-60bc308f5426	2026-08-31 20:46:21.56345+00	\N	\N	\N	product
-5d2f70df-e0dc-4986-bcff-66fd4a5d4a90	Micro Fleece	fabric	KG	\N	2000	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-06 08:21:12.118716+00	\N	in_house	\N	product
-f0b49011-f712-47a3-80b9-b75a877ca300	Interlock Lycra	fabric	KG	\N	2500	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-30 11:45:36.770024+00	\N	in_house	\N	product
+bc16062b-8939-428a-8872-7a6d4313be26	PP	polybags	PCS	\N	860	t	\N	2026-08-06 21:18:20.995209+00	\N	\N	\N	product
 8a11c81c-6a26-4195-bad5-80128627036c	Tape	polybags	KG	130	\N	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-09-26 17:58:01.0511+00	\N	\N	\N	product
 89acf469-10bd-48f9-bcd1-24497e4cf3b3	Scuba Fabric	fabric	KG	\N	1550	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-08-18 21:37:25.397985+00	\N	in_house	88-92% Polyester 8-12% Spandex 	product
 9307a034-5509-4f0c-9674-d948f7cd7ece	Fabric	fabric	KG	\N	2500	t	\N	2026-08-06 21:18:20.995209+00	\N	\N	\N	product
 d29e3283-803e-4355-9a53-2c7f5cf56cbc	Cationic Lycra Jersey	fabric	KG	\N	2000	t	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-08-23 19:12:07.929506+00	\N	in_house	88-92% Polyester  8-12% Spandex 	product
+7f06a687-636e-4f8a-b4be-8fb4d4090352	LLD Polybag	polybags	PCS	110	600	t	\N	2026-08-06 21:18:20.995209+00	\N	\N	\N	product
 \.
 
 
@@ -2672,6 +2698,46 @@ c39f195f-e934-4021-9a9d-4bef58ad1c75	2026-11-01	1f8470e4-7bd0-4a80-bb9a-4bced4d9
 5075ed8b-2772-4fd7-b878-4bcdaa10ea56	2026-11-05	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	0	15000	payment	773178a6-9797-4a50-b3b8-fd845010994c	2026-11-05 19:24:23.496519+00	Petrol/bike sai krai /zamzam	CPV-54
 3dcedb60-f16b-4995-bf74-a343c5cb862f	2026-11-05	c1279a3f-8815-4485-b393-96778ef5a521	\N	5000	0	payment	db1c1be9-d9fe-40ce-b7a0-040b479ec5fb	2026-11-05 19:26:46.286593+00	Zyba	CPV-55
 5afc0d31-b20d-4262-973d-83f0dd63bc1c	2026-11-05	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	0	5000	payment	db1c1be9-d9fe-40ce-b7a0-040b479ec5fb	2026-11-05 19:26:46.286593+00	Zyba	CPV-55
+a24efac0-3710-45fb-9bb9-0ec976e6fb4e	2026-11-01	46ff676e-30cb-49e1-901b-f714a0c05ed1	cb109f23-d502-485d-992a-a41ed5da24b9	228754	0	payment	220429f4-70d2-40f1-9af3-82c30d7c18b9	2026-11-08 21:20:55.855625+00	Online payment 	CRV-38
+e7b96094-99e9-4dc2-91c0-4db53c33db50	2026-11-01	e0069fdb-38ed-4475-b4e7-a51af40322ee	cb109f23-d502-485d-992a-a41ed5da24b9	0	228754	payment	220429f4-70d2-40f1-9af3-82c30d7c18b9	2026-11-08 21:20:55.855625+00	Online payment 	CRV-38
+4e975ada-dc89-4fde-a726-bb9e8a0188e3	2026-10-31	46ff676e-30cb-49e1-901b-f714a0c05ed1	635db2c3-1801-44a6-822a-cf1dbc116223	1717094	0	payment	1bc659af-10f8-4d82-819f-4128c1b03157	2026-11-08 21:28:44.827323+00	\N	CRV-39
+578fd625-7c3a-42f1-9ae1-08486248ea25	2026-10-31	ee3ed7a5-d2be-425c-9b0b-318c8cf646e6	635db2c3-1801-44a6-822a-cf1dbc116223	0	1717094	payment	1bc659af-10f8-4d82-819f-4128c1b03157	2026-11-08 21:28:44.827323+00	\N	CRV-39
+08dc8a56-647d-41ac-aad9-12ca980d7eb7	2026-11-08	46ff676e-30cb-49e1-901b-f714a0c05ed1	258e6e99-919e-4ec0-aab5-4d8cd36fa1b7	69735	0	payment	5c51c43c-bc41-40d2-ae82-3393ee1e7c31	2026-11-08 21:31:27.192631+00	\N	CRV-40
+e313f6c9-0b43-40ea-a50d-8c62179c9675	2026-11-08	c601aae0-067b-436a-9008-626e12fedc44	258e6e99-919e-4ec0-aab5-4d8cd36fa1b7	0	69735	payment	5c51c43c-bc41-40d2-ae82-3393ee1e7c31	2026-11-08 21:31:27.192631+00	\N	CRV-40
+994272b5-3c16-4565-863b-f3c54bf88b97	2026-11-08	46ff676e-30cb-49e1-901b-f714a0c05ed1	7c8ce4e5-42ba-4465-83ef-fa4a208fb5a8	200000	0	payment	d2ed7e89-2b72-4428-b2b3-f3bfff46bd60	2026-11-08 21:32:05.242698+00	\N	CRV-41
+b0c80da7-8039-4de1-9306-1cadabfe6f1e	2026-11-08	a5a3e8ce-c000-4e8a-8b0b-bec262abbe32	7c8ce4e5-42ba-4465-83ef-fa4a208fb5a8	0	200000	payment	d2ed7e89-2b72-4428-b2b3-f3bfff46bd60	2026-11-08 21:32:05.242698+00	\N	CRV-41
+8aa1a938-262d-4d37-bd0a-8e5973c14b5e	2026-11-08	46ff676e-30cb-49e1-901b-f714a0c05ed1	8275f744-f561-4852-b850-203de549895c	96400	0	payment	acaf6284-1218-4fb7-9085-936e3b615118	2026-11-08 21:32:31.258456+00	\N	CRV-42
+b73c1052-522e-46f9-94ff-7d945452a80a	2026-11-08	690fa205-be66-4b6c-8ea4-3372e54692bc	8275f744-f561-4852-b850-203de549895c	0	96400	payment	acaf6284-1218-4fb7-9085-936e3b615118	2026-11-08 21:32:31.258456+00	\N	CRV-42
+c66c278d-3a9b-4b24-9706-49220789c579	2026-10-31	ee3ed7a5-d2be-425c-9b0b-318c8cf646e6	635db2c3-1801-44a6-822a-cf1dbc116223	2396234.940	0	invoice	a96bf594-c669-4c72-8229-2cc01fe93c6f	2026-11-08 21:43:15.695751+00	\N	SI-32
+2d3b2674-e8cb-4e94-8040-cbcc19dedf1e	2026-10-31	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	635db2c3-1801-44a6-822a-cf1dbc116223	0	2396234.940	invoice	a96bf594-c669-4c72-8229-2cc01fe93c6f	2026-11-08 21:43:15.695751+00	\N	SI-32
+4b97a125-b373-4594-90e0-52c0ff5f8cb9	2026-11-08	46ff676e-30cb-49e1-901b-f714a0c05ed1	bb6ec8ae-b1af-4181-90b3-f13405f372a1	23500	0	payment	5c7e6d3b-b3de-4aa8-9a02-71498a713a5c	2026-11-08 21:44:54.662433+00	\N	CRV-43
+2b115238-f723-406c-b294-59f4c992c10f	2026-11-08	50e275b8-01bb-44a7-9443-8cedb5646dd7	bb6ec8ae-b1af-4181-90b3-f13405f372a1	0	23500	payment	5c7e6d3b-b3de-4aa8-9a02-71498a713a5c	2026-11-08 21:44:54.662433+00	\N	CRV-43
+2ed4fb89-391b-43db-824d-e38f0cb54993	2026-11-10	c1279a3f-8815-4485-b393-96778ef5a521	\N	20000	0	payment	2d5a7fb6-53af-48ad-8c9d-5d38d19ea822	2026-11-10 18:21:42.674066+00	Adeel,guriya,zaiba	CPV-56
+4e3e47b2-4ae1-4752-a9e6-5a9012869a39	2026-11-10	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	0	20000	payment	2d5a7fb6-53af-48ad-8c9d-5d38d19ea822	2026-11-10 18:21:42.674066+00	Adeel,guriya,zaiba	CPV-56
+c3dd98a7-b7da-4e49-af04-f2d484923cd8	2026-11-10	04c19961-b817-440f-a92f-492ea308ea29	\N	15000	0	payment	734ec97e-4a56-4675-8e94-82eac625c3e8	2026-11-10 18:22:09.425469+00	Petrol 	CPV-57
+3ab9a686-6f54-45b0-9776-222cc4013a13	2026-11-10	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	0	15000	payment	734ec97e-4a56-4675-8e94-82eac625c3e8	2026-11-10 18:22:09.425469+00	Petrol 	CPV-57
+d81aa3db-aeb0-4009-8555-66069d7910b2	2026-11-12	690fa205-be66-4b6c-8ea4-3372e54692bc	8275f744-f561-4852-b850-203de549895c	91390.0	0	invoice	4b5b3e99-db1d-4431-891e-0fe2da629613	2026-11-12 11:04:19.584974+00	\N	SI-33
+00246e99-8fa7-41b9-8c64-9bbb056ed0d5	2026-11-12	b414cafa-9164-4c44-a264-fb62a28206c1	8275f744-f561-4852-b850-203de549895c	0	91390.0	invoice	4b5b3e99-db1d-4431-891e-0fe2da629613	2026-11-12 11:04:19.584974+00	\N	SI-33
+83a4661a-8028-45e8-b239-0c7db08dabde	2026-11-16	f381c993-3a45-4110-95c4-79702f855f1d	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	94600	0	invoice	c554229b-4897-4b14-a40e-2e36dd234f5d	2026-11-17 17:12:53.788614+00	10×12; 12×14	SI-34
+7f28cd65-e39e-4a0d-9231-c19c08e3c3d3	2026-11-16	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	0	94600	invoice	c554229b-4897-4b14-a40e-2e36dd234f5d	2026-11-17 17:12:53.788614+00	10×12; 12×14	SI-34
+e11ad4de-33d4-4458-bfd7-2495457490da	2026-11-18	f381c993-3a45-4110-95c4-79702f855f1d	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	190710.0	0	invoice	53c373b2-40af-4635-85b4-6eb866d4c634	2026-11-19 19:34:37.098408+00	Print	SI-35
+3fb176e1-1424-4f5d-99f5-b5cb1bde2ae5	2026-11-18	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	0	190710.0	invoice	53c373b2-40af-4635-85b4-6eb866d4c634	2026-11-19 19:34:37.098408+00	Print	SI-35
+c1b559d0-5d1f-4dce-98ee-93cf2ec000d5	2026-11-25	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	394050.0	0	invoice	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	2026-11-25 07:53:25.679663+00	18 bags Polybag 31*52; 3 bags  Polybag. 31*52	SI-36
+1412b838-8b5d-43f0-9c3b-65c31a4db15a	2026-11-25	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	394050.0	invoice	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	2026-11-25 07:53:25.679663+00	18 bags Polybag 31*52; 3 bags  Polybag. 31*52	SI-36
+bec2449a-0dd0-4ab4-8e80-df6d1fde2035	2026-11-01	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	386763.00	0	invoice	5c05bde0-bce5-4741-b3dc-fd654fc8e517	2026-11-25 08:02:59.028488+00	12bags poly bag 31*52; 8 bags polybag 36*56	SI-37
+6e6fb28b-e281-426c-b57a-e392d7394439	2026-11-01	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	386763.00	invoice	5c05bde0-bce5-4741-b3dc-fd654fc8e517	2026-11-25 08:02:59.028488+00	12bags poly bag 31*52; 8 bags polybag 36*56	SI-37
+bba1d89b-de6f-4912-b937-9ca5cd336070	2026-11-25	46ff676e-30cb-49e1-901b-f714a0c05ed1	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	200000	0	payment	7a8d7b78-8543-4d79-8ddf-70c1aba3d1b2	2026-11-25 08:23:04.697036+00	Online rec	CRV-44
+add15410-4e63-4978-aacf-7c2432ab640e	2026-11-25	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	200000	payment	7a8d7b78-8543-4d79-8ddf-70c1aba3d1b2	2026-11-25 08:23:04.697036+00	Online rec	CRV-44
+12228bde-aeeb-4fdd-8f7e-391e757145c9	2026-12-07	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	290561.00	0	invoice	55e8fba3-8d22-4610-aa1c-372242a6147e	2026-12-07 08:09:58.344252+00	13bags Polybag 36*56; 3 bags  polybag 36*56	SI-38
+8925f7ea-d7b8-495e-a474-0293145afa68	2026-12-07	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	290561.00	invoice	55e8fba3-8d22-4610-aa1c-372242a6147e	2026-12-07 08:09:58.344252+00	13bags Polybag 36*56; 3 bags  polybag 36*56	SI-38
+7e9029e8-0a40-4288-8aec-8faac2f703cc	2026-11-25	46ff676e-30cb-49e1-901b-f714a0c05ed1	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	200000	0	payment	9d2b2538-9c9c-4076-846d-c1b610b9eede	2026-12-07 08:16:44.141579+00	Online	CRV-45
+d2bd9ab2-f66d-414e-917b-2e1e83f62a85	2026-11-25	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	200000	payment	9d2b2538-9c9c-4076-846d-c1b610b9eede	2026-12-07 08:16:44.141579+00	Online	CRV-45
+6f063579-70ef-489e-8565-06d6240060cf	2026-12-07	46ff676e-30cb-49e1-901b-f714a0c05ed1	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	300000	0	payment	de454449-d88b-45da-afd3-fd01bea55c4b	2026-12-07 08:17:43.11353+00	Invoice chq	CRV-46
+8f6f1d17-c021-41e8-9658-fbcf6cd4f400	2026-12-07	21c01cc6-ee96-4dcd-83c2-64871c947d95	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	0	300000	payment	de454449-d88b-45da-afd3-fd01bea55c4b	2026-12-07 08:17:43.11353+00	Invoice chq	CRV-46
+79302a15-54ab-4fb6-ae57-e79741cb1e04	2026-12-07	f381c993-3a45-4110-95c4-79702f855f1d	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	51600	0	invoice	fecafaac-c543-4ce5-802b-767bcad43afd	2026-12-07 12:13:21.078502+00	14*18	SI-40
+7777e77a-77b0-4c40-b81f-c6231814b949	2026-12-07	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	0	51600	invoice	fecafaac-c543-4ce5-802b-767bcad43afd	2026-12-07 12:13:21.078502+00	14*18	SI-40
+1b6fc6da-edb3-4521-b3f3-058a3762cc7d	2026-12-07	f9e568c4-fbb6-4500-a222-1a7a53171d4c	15f0a516-f34b-41ce-80df-e21cc0554b9a	433554.00	0	invoice	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	2026-12-07 12:17:04.07849+00	36*60; Reel 26	SI-41
+61a76183-9b43-4361-b32b-59c432fd8eb3	2026-12-07	1f8470e4-7bd0-4a80-bb9a-4bced4d98b8a	15f0a516-f34b-41ce-80df-e21cc0554b9a	0	433554.00	invoice	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	2026-12-07 12:17:04.07849+00	36*60; Reel 26	SI-41
 \.
 
 
@@ -2802,12 +2868,23 @@ b24c34cd-405c-4ee5-bbaa-2775d52a95e6	2026-10-13	3df7c6fc-b219-4436-99c4-4caba186
 93299a0d-05ce-448b-ac03-93aa5c8724e0	2026-10-12	\N	payment	300000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Ghar pa lgy 	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-10-12 19:42:16.886602+00	CPV-49	\N	1aea2139-d6a1-4581-b421-04dee3bb2234	\N
 da63ae71-c4a0-42a6-83f0-adc6256c1d7f	2026-10-12	\N	payment	200000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Shadi ky mamlat	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-10-12 19:43:04.294678+00	CPV-50	\N	1aea2139-d6a1-4581-b421-04dee3bb2234	\N
 9264bdf8-23a7-4aa0-b4ce-5aff255d65e5	2026-10-12	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	receipt	300000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Invoice chq	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-10-12 19:47:16.798833+00	CRV-35	\N	\N	\N
+734ec97e-4a56-4675-8e94-82eac625c3e8	2026-11-10	\N	payment	15000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Petrol 	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-10 18:22:09.425469+00	CPV-57	\N	04c19961-b817-440f-a92f-492ea308ea29	\N
+7a8d7b78-8543-4d79-8ddf-70c1aba3d1b2	2026-11-25	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	receipt	200000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Online rec	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-25 08:23:04.697036+00	CRV-44	\N	\N	\N
 91dac65b-1389-4dfb-b7c0-c23d95e910dd	2026-10-16	\N	payment	350000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Ghr pa lga 	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-10-16 20:09:49.32456+00	CPV-52	\N	5a6b672c-cf6a-40ed-96d6-1c683bf71b65	\N
 63537d92-7d8e-49e6-a256-264848d14416	2026-10-16	\N	payment	300000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Mama ko dia shadi ka lia 	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-10-16 20:10:26.204061+00	CPV-53	\N	5a6b672c-cf6a-40ed-96d6-1c683bf71b65	\N
 b86e8225-d894-4486-8c13-b921ebe62a72	2026-10-29	a24d7d03-9ff9-43ec-8d90-d864f1f53e7c	receipt	100000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Chq Rec Shahid Javed Sports 	posted	\N	\N	3b485a4c-5dcb-4a33-885c-7a9f62427783	2026-10-29 20:55:20.469329+00	CRV-36	\N	\N	\N
 03afb003-2e5a-4804-b8ee-c0a9bc26d245	2026-11-05	67ef9cf6-0e5a-464e-adb3-0badb476a7f0	receipt	170163	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Chq rec	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-05 19:23:37.01685+00	CRV-37	\N	\N	\N
 773178a6-9797-4a50-b3b8-fd845010994c	2026-11-05	\N	payment	15000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Petrol/bike sai krai /zamzam	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-05 19:24:23.496519+00	CPV-54	\N	5a6b672c-cf6a-40ed-96d6-1c683bf71b65	\N
 db1c1be9-d9fe-40ce-b7a0-040b479ec5fb	2026-11-05	\N	payment	5000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Zyba	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-05 19:26:46.286593+00	CPV-55	\N	c1279a3f-8815-4485-b393-96778ef5a521	\N
+220429f4-70d2-40f1-9af3-82c30d7c18b9	2026-11-01	cb109f23-d502-485d-992a-a41ed5da24b9	receipt	228754	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Online payment 	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:20:55.855625+00	CRV-38	\N	\N	\N
+1bc659af-10f8-4d82-819f-4128c1b03157	2026-10-31	635db2c3-1801-44a6-822a-cf1dbc116223	receipt	1717094	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	\N	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:28:44.827323+00	CRV-39	\N	\N	\N
+5c51c43c-bc41-40d2-ae82-3393ee1e7c31	2026-11-08	258e6e99-919e-4ec0-aab5-4d8cd36fa1b7	receipt	69735	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	\N	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:31:27.192631+00	CRV-40	\N	\N	\N
+d2ed7e89-2b72-4428-b2b3-f3bfff46bd60	2026-11-08	7c8ce4e5-42ba-4465-83ef-fa4a208fb5a8	receipt	200000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	\N	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:32:05.242698+00	CRV-41	\N	\N	\N
+acaf6284-1218-4fb7-9085-936e3b615118	2026-11-08	8275f744-f561-4852-b850-203de549895c	receipt	96400	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	\N	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:32:31.258456+00	CRV-42	\N	\N	\N
+5c7e6d3b-b3de-4aa8-9a02-71498a713a5c	2026-11-08	bb6ec8ae-b1af-4181-90b3-f13405f372a1	receipt	23500	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	\N	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-08 21:44:54.662433+00	CRV-43	\N	\N	\N
+2d5a7fb6-53af-48ad-8c9d-5d38d19ea822	2026-11-10	\N	payment	20000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Adeel,guriya,zaiba	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-11-10 18:21:42.674066+00	CPV-56	\N	c1279a3f-8815-4485-b393-96778ef5a521	\N
+9d2b2538-9c9c-4076-846d-c1b610b9eede	2026-11-25	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	receipt	200000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Online	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-12-07 08:16:44.141579+00	CRV-45	\N	\N	\N
+de454449-d88b-45da-afd3-fd01bea55c4b	2026-12-07	1cbc3bf5-99fb-4e0f-98a6-7ab4ba1a85ac	receipt	300000	cash	46ff676e-30cb-49e1-901b-f714a0c05ed1	\N	Invoice chq	posted	\N	\N	e7399901-e484-46a3-95dc-60bc308f5426	2026-12-07 08:17:43.11353+00	CRV-46	\N	\N	\N
 \.
 
 
@@ -2828,6 +2905,8 @@ e7399901-e484-46a3-95dc-60bc308f5426	faraz	Faraz Islam Butt	t	t	2026-08-02 21:45
 --
 
 COPY public.stock_movements (id, item_id, movement_date, quantity_in, quantity_out, unit, reference_type, reference_id, created_at) FROM stdin;
+307e2bdb-5ae1-4a88-8d3c-acc5665520cd	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-10-31	0	3630.659	KG	sale_bill	a96bf594-c669-4c72-8229-2cc01fe93c6f	2026-11-08 21:43:15.695751+00
+4b0c7ef3-6b60-4136-8064-b8f433b74276	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-11-18	0	293.4	KG	sale_bill	53c373b2-40af-4635-85b4-6eb866d4c634	2026-11-19 19:34:37.098408+00
 ee43a43c-88ed-4cdb-b372-0e5a0ad413cd	bc16062b-8939-428a-8872-7a6d4313be26	2026-08-28	0	30	KG	sale_bill	2af26f0a-2772-4fbf-ada3-7fd24f412095	2026-08-28 05:44:42.006853+00
 16347a6a-f024-4312-b912-8c36571c9479	495d1db9-95b6-4be4-9268-226a56554d7a	2026-08-31	0	1600	PCS	sale_bill	42d4600a-20e0-4681-907a-42e33861d4bc	2026-08-31 20:49:09.925778+00
 23f9e9c6-da96-4035-a742-127df50e011a	f2fd52a8-be5e-469d-970a-4e53f9925494	2026-08-31	0	3	PCS	sale_bill	42d4600a-20e0-4681-907a-42e33861d4bc	2026-08-31 20:49:09.925778+00
@@ -2936,6 +3015,20 @@ d37e9c57-0c43-44af-826f-6da73b1849a4	5d2f70df-e0dc-4986-bcff-66fd4a5d4a90	2026-1
 e4252d10-d41e-4a9d-8eba-b9eb334df333	f0b49011-f712-47a3-80b9-b75a877ca300	2026-10-30	0	20.3	KG	sale_bill	700b5a80-bc0e-4798-8216-c35b7672f7a2	2026-10-30 11:46:39.154345+00
 7063589a-0af0-43fc-852a-90c83c714ca8	f0b49011-f712-47a3-80b9-b75a877ca300	2026-10-30	0	18.4	KG	sale_bill	700b5a80-bc0e-4798-8216-c35b7672f7a2	2026-10-30 11:46:39.154345+00
 7df898e7-df10-4cde-ad5f-287d77c4dfa9	f0b49011-f712-47a3-80b9-b75a877ca300	2026-10-30	0	18.3	KG	sale_bill	700b5a80-bc0e-4798-8216-c35b7672f7a2	2026-10-30 11:46:39.154345+00
+b3037e23-19c1-40b0-9369-031b9db2f214	f0b49011-f712-47a3-80b9-b75a877ca300	2026-11-12	0	18.5	KG	sale_bill	4b5b3e99-db1d-4431-891e-0fe2da629613	2026-11-12 11:04:19.584974+00
+341c14e7-6393-4e00-aa60-7c0e673d3535	5d2f70df-e0dc-4986-bcff-66fd4a5d4a90	2026-11-12	0	25.9	KG	sale_bill	4b5b3e99-db1d-4431-891e-0fe2da629613	2026-11-12 11:04:19.584974+00
+3e0ca405-a72b-4bef-b49e-8796422cbe64	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-11-25	0	80.5	KG	sale_bill	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	2026-11-25 07:53:25.679663+00
+61a26fa7-6f84-4039-807e-a41dc315dc1a	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-11-25	0	444.9	KG	sale_bill	dc66c67a-0a4a-4cfb-8aa2-d2accecec62d	2026-11-25 07:53:25.679663+00
+7f7b94b4-3427-4d19-bc07-3331fe056745	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-12-07	0	57.7	KG	sale_bill	55e8fba3-8d22-4610-aa1c-372242a6147e	2026-12-07 08:09:58.344252+00
+6e02552d-e39c-4b99-ab0a-0d4f5154eca8	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-12-07	0	334.95	KG	sale_bill	55e8fba3-8d22-4610-aa1c-372242a6147e	2026-12-07 08:09:58.344252+00
+81033b1b-52f9-4599-b261-18d719f04c5c	bc16062b-8939-428a-8872-7a6d4313be26	2026-12-07	0	60	KG	sale_bill	fecafaac-c543-4ce5-802b-767bcad43afd	2026-12-07 12:13:21.078502+00
+4b513166-fcac-45bd-b786-006bb9a6fb84	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-12-07	0	563.3	KG	sale_bill	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	2026-12-07 12:17:04.07849+00
+3fd26a4f-4780-41b4-a63a-2f3fbe92b593	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-12-07	0	159.29	KG	sale_bill	bf0c26c0-2124-4cb7-bae2-30f911f6b29d	2026-12-07 12:17:04.07849+00
+d6fdf226-03d9-4435-b527-61fd7ec57a35	bc16062b-8939-428a-8872-7a6d4313be26	2026-11-16	0	50	KG	sale_bill	c554229b-4897-4b14-a40e-2e36dd234f5d	2026-11-17 17:12:53.788614+00
+ecf3779f-645b-4897-9549-f9379bc6bfcb	bc16062b-8939-428a-8872-7a6d4313be26	2026-11-16	0	30	KG	sale_bill	c554229b-4897-4b14-a40e-2e36dd234f5d	2026-11-17 17:12:53.788614+00
+5503c2b9-0dc8-4e81-8b66-1ab6d4b80ab4	bc16062b-8939-428a-8872-7a6d4313be26	2026-11-16	0	30	KG	sale_bill	c554229b-4897-4b14-a40e-2e36dd234f5d	2026-11-17 17:12:53.788614+00
+df73837f-f9e6-4d9b-8938-138b68de5d93	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-11-01	0	303.5	KG	sale_bill	5c05bde0-bce5-4741-b3dc-fd654fc8e517	2026-11-25 08:02:59.028488+00
+a51cab24-0eda-4e3f-85da-b5ed1c3599b4	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-11-01	0	192.35	KG	sale_bill	5c05bde0-bce5-4741-b3dc-fd654fc8e517	2026-11-25 08:02:59.028488+00
 3401dca6-9a5a-4736-a913-0447f126bfc1	a4d88bd2-4cc5-46b6-8a5a-7320f8676507	2026-10-30	1	0	PCS	purchase_bill	ea59d196-d4d7-465a-ac20-2598ecbf8aed	2026-10-30 19:16:45.054789+00
 539174c7-e637-46f6-ab4f-ca85e302a145	4237b09a-1618-403a-9c21-18976904a79d	2026-10-30	1	0	PCS	purchase_bill	ea59d196-d4d7-465a-ac20-2598ecbf8aed	2026-10-30 19:16:45.054789+00
 a3105929-95f8-4b89-998c-97761ec3d8f3	7f06a687-636e-4f8a-b4be-8fb4d4090352	2026-10-30	125	0	PCS	purchase_bill	ea59d196-d4d7-465a-ac20-2598ecbf8aed	2026-10-30 19:16:45.054789+00
@@ -2966,14 +3059,14 @@ SELECT pg_catalog.setval('public.brv_seq', 1, false);
 -- Name: cpv_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.cpv_seq', 55, true);
+SELECT pg_catalog.setval('public.cpv_seq', 57, true);
 
 
 --
 -- Name: crv_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.crv_seq', 37, true);
+SELECT pg_catalog.setval('public.crv_seq', 46, true);
 
 
 --
@@ -3008,7 +3101,7 @@ SELECT pg_catalog.setval('public.purchase_return_seq', 1, false);
 -- Name: sale_invoice_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.sale_invoice_seq', 31, true);
+SELECT pg_catalog.setval('public.sale_invoice_seq', 41, true);
 
 
 --
@@ -3925,5 +4018,5 @@ ALTER TABLE public.stock_movements ENABLE ROW LEVEL SECURITY;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 59JkdwayKEtLYhKhyNYURpmdVaET27CLGzezFchKiOOg2V8zC6wEbI6aWcI6Yhs
+\unrestrict 32QneFG7iYeDAIE4dD6RuYlDPKjtTGk7JurHv89ZDdv6iUkz2WfVaBD1Xi2Jauq
 
